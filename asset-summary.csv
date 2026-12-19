@@ -1,0 +1,5 @@
+asset,total_alerts,allow_count,deny_count,review_count,manual_review_candidates
+LAB-01,8,1,2,5,1
+LAB-02,10,5,1,4,3
+LAB-03,6,1,2,3,0
+TOTAL,24,7,5,12,4
