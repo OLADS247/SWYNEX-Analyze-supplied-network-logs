@@ -1,0 +1,25 @@
+event_id,asset,service,severity,event_type,decision,analyst_assessment,analyst_note
+EVENT-0003,LAB-01,Consultation,high,configuration_change,deny,No false-positive conclusion from supplied fields,No rule-based flag; retain for context.
+EVENT-0014,LAB-01,Consultation,high,login,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0016,LAB-01,Installation,low,configuration_change,deny,No false-positive conclusion from supplied fields,No rule-based flag; retain for context.
+EVENT-0017,LAB-01,Consultation,high,access_denied,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0019,LAB-01,Consultation,medium,configuration_change,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0021,LAB-01,Consultation,low,access_denied,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0023,LAB-01,Consultation,medium,configuration_change,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0024,LAB-01,Installation,medium,access_denied,allow,Manual-review candidate,Access-denied event recorded as allow; verify context before classification.
+EVENT-0001,LAB-02,Installation,low,access_denied,allow,Manual-review candidate,Access-denied event recorded as allow; verify context before classification.
+EVENT-0002,LAB-02,Installation,low,access_denied,deny,No false-positive conclusion from supplied fields,No rule-based flag; retain for context.
+EVENT-0004,LAB-02,Consultation,high,login,allow,Manual-review candidate,High-severity event recorded as allow; verify context before classification.
+EVENT-0009,LAB-02,Repair,low,access_denied,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0010,LAB-02,Installation,low,configuration_change,allow,No false-positive conclusion from supplied fields,No rule-based flag; retain for context.
+EVENT-0013,LAB-02,Repair,high,access_denied,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0015,LAB-02,Consultation,low,configuration_change,allow,No false-positive conclusion from supplied fields,No rule-based flag; retain for context.
+EVENT-0018,LAB-02,Installation,low,login,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0020,LAB-02,Repair,high,login,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,Manual-review candidate,High-severity event recorded as allow; verify context before classification.
+EVENT-0005,LAB-03,Repair,high,login,deny,No false-positive conclusion from supplied fields,No rule-based flag; retain for context.
+EVENT-0006,LAB-03,Installation,low,configuration_change,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,No false-positive conclusion from supplied fields,No rule-based flag; retain for context.
+EVENT-0008,LAB-03,Installation,high,configuration_change,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
+EVENT-0011,LAB-03,Repair,low,access_denied,deny,No false-positive conclusion from supplied fields,No rule-based flag; retain for context.
+EVENT-0012,LAB-03,Repair,high,configuration_change,review,No false-positive conclusion from supplied fields,Review decision; supplied fields do not establish false-positive status.
