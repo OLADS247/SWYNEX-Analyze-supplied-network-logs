@@ -1,0 +1,7 @@
+field_name,description,notes
+event_id,Synthetic event identifier,Preserve as text; expected to be unique
+asset,Asset identifier,Fictional practice asset
+service,Service associated with the event,Fictional practice value
+severity,Severity level,Expected values: low; medium; high
+event_type,Type of event,Fictional practice value
+decision,Recorded decision,Expected values: allow; deny; review
