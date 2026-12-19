@@ -1,0 +1,4 @@
+test_id,scenario,expected_result,observed_result,evidence,result
+T01,Normal input,"Load 24 records; verify unique IDs and asset grouping","24 records loaded; 24 unique IDs; LAB-01=8 LAB-02=10 LAB-03=6; allow=7 deny=5 review=12; 4 manual-review candidates","Record-count, uniqueness, decision-count and grouping checks","PASS"
+T02,Missing input,"Missing CSV is detected and analysis does not continue","A non-existent CSV path raised FileNotFoundError; no analysis was produced","FileNotFoundError from file-loading operation","PASS"
+T03,Invalid severity,"Severity value outside documented values is detected","Temporary copy with EVENT-0001 severity set to urgent was detected; original input unchanged","EVENT-0001 | urgent","PASS"
